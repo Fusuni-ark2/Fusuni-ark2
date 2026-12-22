@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Snow and Moon</title><desc id="desc">A quiet midnight winter landscape with a bright moon and snowy mountains.</desc>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080f20"/><stop offset="1" stop-color="#1b3156"/></linearGradient><radialGradient id="moon"><stop offset="0" stop-color="#fff"/><stop offset=".78" stop-color="#e4f0ff"/><stop offset="1" stop-color="#a9c8ef"/></radialGradient></defs>
+<rect width="1200" height="320" rx="18" fill="url(#sky)"/>
+<circle cx="920" cy="105" r="68" fill="#a9c8ef" opacity=".12"/><circle cx="920" cy="105" r="48" fill="url(#moon)"/>
+<g fill="#e5f1ff"><circle cx="100" cy="60" r="2"/><circle cx="220" cy="110" r="1.5"/><circle cx="380" cy="45" r="2"/><circle cx="520" cy="90" r="1.5"/><circle cx="680" cy="45" r="2"/><circle cx="1080" cy="45" r="2"/><circle cx="1120" cy="170" r="1.5"/><circle cx="760" cy="150" r="1.5"/><circle cx="300" cy="180" r="1.5"/><circle cx="860" cy="35" r="1"/></g>
+<path d="M0 250 170 130 300 245 440 150 600 270 760 155 920 250 1050 145 1200 250V320H0Z" fill="#294366"/>
+<path d="m0 275 190-80 150 85 180-90 180 90 200-90 180 85 120-65v110H0Z" fill="#172d4d"/>
+<path d="M0 290q300-30 600 5t600-10v35H0Z" fill="#dceaff" opacity=".13"/>
+<g fill="#e2efff" opacity=".8"><circle cx="140" cy="230" r="2"/><circle cx="250" cy="280" r="2"/><circle cx="480" cy="260" r="2"/><circle cx="820" cy="280" r="2"/><circle cx="1040" cy="245" r="2"/></g>
+</svg>

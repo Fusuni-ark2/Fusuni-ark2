@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="70" viewBox="0 0 1200 70" role="img" aria-label="Moon divider">
+<path d="M20 35H550M650 35H1180" stroke="#334b70" stroke-width="1"/>
+<g fill="#93c5fd"><circle cx="570" cy="20" r="2"/><circle cx="630" cy="50" r="2"/><circle cx="600" cy="12" r="1.5"/><circle cx="590" cy="55" r="1.5"/><circle cx="610" cy="25" r="1"/></g>
+<path d="M610 17a20 20 0 1 0 20 26 16 16 0 0 1-20-26Z" fill="#dceaff"/>
+</svg>
