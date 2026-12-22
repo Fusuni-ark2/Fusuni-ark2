@@ -1,8 +1,12 @@
 <div align="center">
   <img src="./assets/banner.svg" width="100%" alt="Snow and Moon banner" />
-  <h1>❄️ Fusuni-ark2</h1>
-  <h3>Building, Learning & Exploring.</h3>
-  <p><em>Under the moonlight, ideas become reality.</em></p>
+  # ❄️ Fusuni-ark2
+
+### Building, Learning & Exploring.
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=93C5FD&center=true&vCenter=true&width=450&lines=Informatics+Student;Exploring+Web+Development;Learning+One+Step+at+a+Time" alt="Typing SVG" />
+
+*Under the moonlight, ideas become reality.*
 </div>
 
 ---
