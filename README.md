@@ -1,6 +1,7 @@
 <div align="center">
   <img src="./assets/banner.svg" width="100%" alt="Snow and Moon banner" />
-  # ❄️ Fusuni-ark2
+
+# ❄️ Fusuni-ark2
 
 ### Building, Learning & Exploring.
 
