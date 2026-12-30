@@ -30,7 +30,7 @@ Hello! I'm **Fusuni-ark2**, an Informatics student interested in software develo
 
 **Languages**
 
-<p><img src="https://skillicons.dev/icons?i=html,css,js,php" alt="HTML, CSS, JavaScript, PHP" /></p>
+<p><img src="https://skillicons.dev/icons?i=html,css,js,php,python" alt="HTML, CSS, JavaScript, PHP , PYTHON" /></p>
 
 **Backend**
 
